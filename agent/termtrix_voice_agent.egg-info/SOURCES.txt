@@ -1,0 +1,8 @@
+pyproject.toml
+app/server.py
+app/api/webrtc.py
+termtrix_voice_agent.egg-info/PKG-INFO
+termtrix_voice_agent.egg-info/SOURCES.txt
+termtrix_voice_agent.egg-info/dependency_links.txt
+termtrix_voice_agent.egg-info/requires.txt
+termtrix_voice_agent.egg-info/top_level.txt

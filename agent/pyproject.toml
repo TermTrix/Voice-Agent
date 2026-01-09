@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "termtrix-voice-agent"
+version = "0.1.0"
+description = "Termtrix voice agent"
+authors = [
+    { name = "Termtrix", email = "termtrix@community.com" }
+]
+requires-python = ">=3.10"
+
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "aiortc",
+    "python-socketio"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
